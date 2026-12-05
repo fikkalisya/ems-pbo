@@ -41,4 +41,7 @@ java -cp out:uji_out UjiLogika        # Windows: gunakan ; sebagai pengganti :
 Aplikasi ini merupakan simulasi estimasi, bukan pembacaan meteran listrik aktual. Tarif dimasukkan oleh pengguna (angka desimal memakai titik, tanpa pemisah ribuan). Penghitungan menggunakan daya nominal dan durasi pemakaian harian; belum memperhitungkan faktor daya, perubahan beban, pajak, biaya administrasi, atau skema tarif bertingkat.
 
 ## Anggota kelompok
-Isi nama, NIM, dan kelas pada laporan sebelum dikumpulkan.
+Marcellino Herlambang	257006111195
+Fikka Alisya Putri Taofik	257006111203
+Muhammad Faiz Abdul Lathief	257006111214
+
